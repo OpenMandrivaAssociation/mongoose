@@ -6,6 +6,7 @@ Release:	6
 License:	MIT
 URL:		https://code.google.com/p/mongoose
 Source0:	http://mongoose.googlecode.com/files/mongoose-%{version}.zip
+BuildRequires:	make
 BuildRequires:	pkgconfig(openssl)
 
 %description
